@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Work | SEIP Project NGO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__wrap">
+      <a class="brand" href="index.html">
+        <img src="images/seip-logo.png" alt="SEIP Project logo" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="work.html" class="is-active">Our Work</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="donate.html">Donate Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="work-hero">
+      <div class="work-hero__bg" aria-hidden="true"></div>
+      <div class="container work-hero__content">
+        <h1>Our Work & Projects</h1>
+        <p>
+          Discover the comprehensive initiatives we have undertaken to create lasting
+          positive change in communities.
+        </p>
+      </div>
+    </section>
+
+    <section class="work-projects">
+      <div class="container">
+        <div class="work-projects__filters">
+          <button class="is-active" data-filter="all" type="button">
+            All Projects <span class="work-projects__count">(6)</span>
+          </button>
+          <button data-filter="healthcare" type="button">
+            Healthcare <span class="work-projects__count">(2)</span>
+          </button>
+          <button data-filter="education" type="button">
+            Education <span class="work-projects__count">(1)</span>
+          </button>
+          <button data-filter="infrastructure" type="button">
+            Infrastructure <span class="work-projects__count">(2)</span>
+          </button>
+          <button data-filter="empowerment" type="button">
+            Empowerment <span class="work-projects__count">(1)</span>
+          </button>
+        </div>
+
+        <div class="work-projects__grid">
+          <article class="project-card" data-category="healthcare">
+            <div class="project-card__image placeholder-image">🖼</div>
+            <div class="project-card__body">
+              <span class="project-card__tag project-card__tag--green">ONGOING</span>
+              <h4 class="project-card__sub">HEALTHCARE</h4>
+              <h3>Mobile Health Clinics</h3>
+              <p>Providing essential healthcare services to remote villages through mobile medical units equipped with modern equipment.</p>
+              <div class="project-card__meta">
+                <span>📍 Rajasthan Villages</span>
+                <span>👥 2,500+ beneficiaries</span>
+                <span>🗓 Started: January 2023</span>
+              </div>
+              <a href="#" class="project-card__link" aria-haspopup="dialog">Learn More</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="education">
+            <img class="project-card__image" src="images/img5.jpg" alt="Student learning initiative" />
+            <div class="project-card__body">
+              <span class="project-card__tag project-card__tag--green">ONGOING</span>
+              <h4 class="project-card__sub">EDUCATION</h4>
+              <h3>Digital Learning Centers</h3>
+              <p>Establishing computer labs and digital literacy programs in government schools to bridge the digital divide.</p>
+              <div class="project-card__meta">
+                <span>📍 Uttar Pradesh</span>
+                <span>👥 800+ beneficiaries</span>
+                <span>🗓 Started: March 2023</span>
+              </div>
+              <a href="#" class="project-card__link" aria-haspopup="dialog">Learn More</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="infrastructure">
+            <img class="project-card__image" src="images/img6.jpg" alt="Clean water project" />
+            <div class="project-card__body">
+              <span class="project-card__tag">COMPLETED</span>
+              <h4 class="project-card__sub">INFRASTRUCTURE</h4>
+              <h3>Clean Water Initiative</h3>
+              <p>Installing water filtration systems and bore wells to provide clean drinking water to remote villages.</p>
+              <div class="project-card__meta">
+                <span>📍 Madhya Pradesh</span>
+                <span>👥 3,000+ beneficiaries</span>
+                <span>🗓 Started: June 2022</span>
+              </div>
+              <a href="#" class="project-card__link" aria-haspopup="dialog">Learn More</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="empowerment">
+            <img class="project-card__image" src="images/img7.jpg" alt="Women leadership initiative" />
+            <div class="project-card__body">
+              <span class="project-card__tag project-card__tag--green">ONGOING</span>
+              <h4 class="project-card__sub">EMPOWERMENT</h4>
+              <h3>Women Skill Development</h3>
+              <p>Empowering rural women through skill development programs including tailoring, handicrafts, and financial literacy.</p>
+              <div class="project-card__meta">
+                <span>📍 Gujarat Villages</span>
+                <span>👥 400+ beneficiaries</span>
+                <span>🗓 Started: September 2023</span>
+              </div>
+              <a href="#" class="project-card__link" aria-haspopup="dialog">Learn More</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="infrastructure">
+            <img class="project-card__image" src="images/img8.jpg" alt="Environment and livelihood project" />
+            <div class="project-card__body">
+              <span class="project-card__tag">COMPLETED</span>
+              <h4 class="project-card__sub">INFRASTRUCTURE</h4>
+              <h3>Solar Energy Project</h3>
+              <p>Installing solar panels in rural schools and community centers to provide sustainable energy solutions.</p>
+              <div class="project-card__meta">
+                <span>📍 Haryana</span>
+                <span>👥 1,200+ beneficiaries</span>
+                <span>🗓 Started: April 2022</span>
+              </div>
+              <a href="#" class="project-card__link" aria-haspopup="dialog">Learn More</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="healthcare">
+            <img class="project-card__image" src="images/img1.jpg" alt="Child nutrition project" />
+            <div class="project-card__body">
+              <span class="project-card__tag project-card__tag--green">ONGOING</span>
+              <h4 class="project-card__sub">HEALTHCARE</h4>
+              <h3>Child Nutrition Program</h3>
+              <p>Addressing malnutrition among children through supplementary nutrition programs and health monitoring.</p>
+              <div class="project-card__meta">
+                <span>📍 Bihar Villages</span>
+                <span>👥 1,500+ beneficiaries</span>
+                <span>🗓 Started: August 2023</span>
+              </div>
+              <a href="#" class="project-card__link" aria-haspopup="dialog">Learn More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="collective-impact">
+      <div class="container">
+        <header class="collective-impact__head">
+          <h2>Collective Impact</h2>
+          <p>The measurable difference we've made together</p>
+        </header>
+
+        <div class="collective-impact__grid">
+          <article class="collective-impact__item">
+            <h3 class="collective-impact__num collective-impact__num--orange">25+</h3>
+            <p>Active Projects</p>
+          </article>
+
+          <article class="collective-impact__item">
+            <h3 class="collective-impact__num collective-impact__num--green">10,000+</h3>
+            <p>Lives Impacted</p>
+          </article>
+
+          <article class="collective-impact__item">
+            <h3 class="collective-impact__num collective-impact__num--blue">150+</h3>
+            <p>Villages Reached</p>
+          </article>
+
+          <article class="collective-impact__item">
+            <h3 class="collective-impact__num collective-impact__num--purple">$2.5M</h3>
+            <p>Total Investment</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="project-modal__backdrop" id="projectModalBackdrop"></div>
+      <div class="project-modal__panel">
+        <button class="project-modal__close" type="button" aria-label="Close">×</button>
+
+        <div class="project-modal__media" aria-hidden="true">
+          <img class="project-modal__img" src="" alt="" />
+        </div>
+
+        <div class="project-modal__pillrow">
+          <span class="project-modal__status" data-modal-status></span>
+          <span class="project-modal__category" data-modal-category></span>
+        </div>
+
+        <h2 class="project-modal__title" data-modal-title></h2>
+
+        <div class="project-modal__facts">
+          <div class="project-modal__fact">
+            <strong>Location:</strong> <span data-modal-location></span>
+          </div>
+          <div class="project-modal__fact">
+            <strong>Beneficiaries:</strong> <span data-modal-beneficiaries></span>
+          </div>
+          <div class="project-modal__fact">
+            <strong>Started:</strong> <span data-modal-started></span>
+          </div>
+        </div>
+
+        <div class="project-modal__section">
+          <h3>Description</h3>
+          <p data-modal-description></p>
+        </div>
+
+        <div class="project-modal__section">
+          <h3>Impact Achieved</h3>
+          <p data-modal-impact></p>
+        </div>
+
+        <div class="project-modal__section">
+          <h3>Key Activities</h3>
+          <ul class="project-modal__activities" data-modal-activities></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo-row">
+              <img src="images/seip-logo.png" alt="SEIP Project logo" />
+            </div>
+            <p>
+              Empowering communities through education, healthcare, and
+              sustainable development. Creating positive change since 2016.
+            </p>
+            <ul class="footer-contact">
+              <li>123 Service Road, Capital Region</li>
+              <li>+252 61 456 7890</li>
+              <li>info@seipproject.org</li>
+            </ul>
+          </div>
+
+          <nav class="footer-links" aria-label="Quick Links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="work.html">Our Work</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+
+          <nav class="footer-links" aria-label="Get Involved">
+            <h3>Get Involved</h3>
+            <a href="donate.html">Donate Now</a>
+            <a href="get-involved.html">Volunteer</a>
+            <a href="#">Partnership</a>
+            <a href="#">Fundraise</a>
+          </nav>
+
+          <nav class="footer-links" aria-label="Resources">
+            <h3>Resources</h3>
+            <a href="#">Annual Reports</a>
+            <a href="index.html#stories">Impact Stories</a>
+            <a href="#">Media Kit</a>
+            <a href="#">Newsletter</a>
+          </nav>
+        </div>
+
+        <div class="footer-newsletter">
+          <div>
+            <h3>Stay Updated</h3>
+            <p>Subscribe to our newsletter for impact stories and updates.</p>
+          </div>
+          <form class="footer-newsletter__form">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">x</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+          <p>&copy; <span id="year"></span> SEIP Project NGO. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

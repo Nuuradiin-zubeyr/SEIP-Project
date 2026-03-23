@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate | SEIP Project NGO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__wrap">
+      <a class="brand" href="index.html">
+        <img src="images/seip-logo.png" alt="SEIP Project logo" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="work.html">Our Work</a></li>
+          <li><a href="donate.html" class="is-active">Donate</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="#donateForm">Donate Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="donate-hero">
+      <div class="container donate-hero__inner">
+        <h1>Make a Difference Today</h1>
+        <p>
+          Your contribution creates ripples of positive change in communities across India.
+          Every donation, big or small, transforms lives and builds brighter futures.
+        </p>
+        <div class="donate-hero__pill">80G Tax Exemption | 100% Secure</div>
+      </div>
+    </section>
+
+    <section class="donate-form" id="donateForm">
+      <div class="container donate-layout">
+        <section class="donate-panel">
+          <h2>Choose Your Contribution</h2>
+
+          <div class="donation-cycle">
+            <button type="button" class="cycle-btn is-active">One-Time Donation</button>
+            <button type="button" class="cycle-btn">Monthly Donation</button>
+          </div>
+
+          <div class="donate-section">
+            <h3>Select Amount</h3>
+            <div class="donate-amounts">
+              <button class="donate-amount is-active" type="button" data-amount="500">$500</button>
+              <button class="donate-amount" type="button" data-amount="1000">$1,000</button>
+              <button class="donate-amount" type="button" data-amount="2500">$2,500</button>
+              <button class="donate-amount" type="button" data-amount="5000">$5,000</button>
+              <button class="donate-amount" type="button" data-amount="10000">$10,000</button>
+            </div>
+            <input class="donate-custom" type="number" name="amount" placeholder="Enter custom amount" min="1" />
+          </div>
+
+          <div class="donate-section">
+            <h3>Choose a Cause (Optional)</h3>
+            <div class="cause-grid">
+              <label class="cause-card">
+                <input type="radio" name="cause" checked />
+                <span class="cause-card__title">Education for All</span>
+                <small>Support scholarships, school kits, and digital education access.</small>
+              </label>
+              <label class="cause-card">
+                <input type="radio" name="cause" />
+                <span class="cause-card__title">Healthcare Access</span>
+                <small>Fund mobile clinics, medicines, and health camps.</small>
+              </label>
+              <label class="cause-card">
+                <input type="radio" name="cause" />
+                <span class="cause-card__title">General Fund</span>
+                <small>Support our broadest social and emergency programs.</small>
+              </label>
+              <label class="cause-card">
+                <input type="radio" name="cause" />
+                <span class="cause-card__title">Infrastructure Development</span>
+                <small>Build schools, health centers, and community facilities.</small>
+              </label>
+            </div>
+          </div>
+
+          <div class="donate-section">
+            <h3>Payment Method</h3>
+            <div class="payment-grid">
+              <label class="payment-card">
+                <input type="radio" name="payment" checked />
+                <span>UPI</span>
+                <small>Google Pay, PhonePe, Paytm</small>
+              </label>
+              <label class="payment-card">
+                <input type="radio" name="payment" />
+                <span>Credit/Debit Card</span>
+                <small>Visa, Mastercard, RuPay</small>
+              </label>
+              <label class="payment-card">
+                <input type="radio" name="payment" />
+                <span>Net Banking</span>
+                <small>All major banks supported</small>
+              </label>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--donate-wide" type="button">Secure Donate</button>
+        </section>
+
+        <aside class="donate-side">
+          <article class="side-card side-card--why">
+            <h3>Why Donate with Us?</h3>
+            <ul class="why-list">
+              <li>Tax exemption under 80G</li>
+              <li>100% secure transactions</li>
+              <li>Transparent fund utilization</li>
+              <li>Regular impact updates</li>
+              <li>Certificate of donation</li>
+              <li>Option to remain anonymous</li>
+            </ul>
+          </article>
+
+          <article class="side-card side-card--donors">
+            <h3>What Our Donors Say</h3>
+
+            <div class="donor-item">
+              <img src="images/img3.jpg" alt="Arjun Mehta" />
+              <div class="donor-item__content">
+                <p>"Being a regular donor gives me immense satisfaction knowing I am making a consistent difference."</p>
+                <div class="donor-item__meta">
+                  <strong>Nuradiin</strong>
+                  <span>$5,000 monthly</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="donor-item">
+              <span class="donor-item__placeholder">🖼</span>
+              <div class="donor-item__content">
+                <p>"The transparency in fund utilization convinced me to contribute. Great work!"</p>
+                <div class="donor-item__meta">
+                  <strong>Zubeir</strong>
+                  <span>$10,000 one-time</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="side-card side-card--help">
+            <h3>Need Help?</h3>
+            <p class="help-question">Have questions about your donation or need assistance?</p>
+            <div class="help-line">
+              <strong>Email:</strong> donate@shreechetanfoundation.org
+            </div>
+            <div class="help-line">
+              <strong>Phone:</strong> +91 97675 43210
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="tax-benefits">
+      <div class="container">
+        <header class="tax-benefits__head">
+          <h2>Tax Benefits & Transparency</h2>
+          <p>Your donations are tax-deductible and transparently utilized</p>
+        </header>
+
+        <div class="tax-benefits__grid">
+          <article class="tax-card">
+            <span class="tax-card__icon tax-card__icon--green">🛡</span>
+            <h3>80G Certification</h3>
+            <p>Get 50% tax deduction on your donations under Section 80G</p>
+          </article>
+
+          <article class="tax-card">
+            <span class="tax-card__icon tax-card__icon--blue">👥</span>
+            <h3>Direct Impact</h3>
+            <p>85% of funds directly reach beneficiaries, 15% for operations</p>
+          </article>
+
+          <article class="tax-card">
+            <span class="tax-card__icon tax-card__icon--green">✔</span>
+            <h3>Regular Updates</h3>
+            <p>Quarterly reports on fund utilization and impact metrics</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo-row">
+              <img src="images/seip-logo.png" alt="SEIP Project logo" />
+            </div>
+            <p>
+              Empowering communities through education, healthcare, and
+              sustainable development. Creating positive change since 2016.
+            </p>
+            <ul class="footer-contact">
+              <li>123 Service Road, Capital Region</li>
+              <li>+252 61 456 7890</li>
+              <li>info@seipproject.org</li>
+            </ul>
+          </div>
+
+          <nav class="footer-links" aria-label="Quick Links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="work.html">Our Work</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+
+          <nav class="footer-links" aria-label="Get Involved">
+            <h3>Get Involved</h3>
+            <a href="donate.html">Donate Now</a>
+            <a href="get-involved.html">Volunteer</a>
+            <a href="#">Partnership</a>
+            <a href="#">Fundraise</a>
+          </nav>
+
+          <nav class="footer-links" aria-label="Resources">
+            <h3>Resources</h3>
+            <a href="#">Annual Reports</a>
+            <a href="index.html#stories">Impact Stories</a>
+            <a href="#">Media Kit</a>
+            <a href="#">Newsletter</a>
+          </nav>
+        </div>
+
+        <div class="footer-newsletter">
+          <div>
+            <h3>Stay Updated</h3>
+            <p>Subscribe to our newsletter for impact stories and updates.</p>
+          </div>
+          <form class="footer-newsletter__form">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">x</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+          <p>&copy; <span id="year"></span> SEIP Project NGO. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var wrap = document.querySelector(".donate-layout");
+      if (!wrap) return;
+      var amountButtons = wrap.querySelectorAll(".donate-amount[data-amount]");
+      var amountInput = wrap.querySelector(".donate-custom");
+      var cycleBtns = wrap.querySelectorAll(".cycle-btn");
+
+      amountButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          amountButtons.forEach(function (b) {
+            b.classList.remove("is-active");
+          });
+          btn.classList.add("is-active");
+          if (amountInput) amountInput.value = btn.getAttribute("data-amount") || "";
+        });
+      });
+
+      cycleBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          cycleBtns.forEach(function (b) {
+            b.classList.remove("is-active");
+          });
+          btn.classList.add("is-active");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+

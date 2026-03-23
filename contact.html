@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | SEIP Project NGO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__wrap">
+      <a class="brand" href="index.html">
+        <img src="images/seip-logo.png" alt="SEIP Project logo" />
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="work.html">Our Work</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="get-involved.html">Get Involved</a></li>
+          <li><a href="contact.html" class="is-active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary header__cta" href="donate.html">Donate Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-hero" aria-label="Contact hero">
+      <div class="container contact-hero__inner">
+        <h1>Get in Touch</h1>
+        <p>
+          We'd love to hear from you. Whether you have questions, want to volunteer, or are
+          interested in partnering with us, we're here to help.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-main" id="contactMain">
+      <div class="container donate-layout contact-layout">
+        <section class="donate-panel contact-panel" aria-label="Contact form">
+          <h2>Send us a message</h2>
+          <form class="contact-form" action="#" method="post">
+            <div class="contact-form__grid">
+              <label class="contact-field">
+                <span>Your Name *</span>
+                <input type="text" name="name" required />
+              </label>
+              <label class="contact-field">
+                <span>Your Email *</span>
+                <input type="email" name="email" required />
+              </label>
+            </div>
+
+            <label class="contact-field contact-field--full">
+              <span>Subject</span>
+              <input type="text" name="subject" />
+            </label>
+
+            <label class="contact-field contact-field--full">
+              <span>Message *</span>
+              <textarea name="message" rows="5" required placeholder="Write your message..."></textarea>
+            </label>
+
+            <button class="btn btn--primary contact-submit" type="submit">
+              Submit Message
+            </button>
+          </form>
+
+          <article class="contact-faq">
+            <h3>Frequently Asked Questions</h3>
+
+            <div class="contact-faq__item">
+              <h4>How can I donate to your foundation?</h4>
+              <p>
+                You can donate online through our secure donation page, via bank transfer, or by
+                visiting our office. All donations are eligible for 80G tax benefits.
+              </p>
+            </div>
+
+            <div class="contact-faq__item">
+              <h4>How do I become a volunteer?</h4>
+              <p>
+                Visit our "Get Involved" page and fill out the volunteer registration form. Our team
+                will contact you within 48 hours to discuss opportunities.
+              </p>
+            </div>
+
+            <div class="contact-faq__item">
+              <h4>Can I visit your projects?</h4>
+              <p>
+                Yes! We organize regular field visits for donors and supporters. Contact us to
+                schedule a visit to see our work firsthand.
+              </p>
+            </div>
+
+            <div class="contact-faq__item">
+              <h4>How is my donation used?</h4>
+              <p>
+                We maintain complete transparency with 85% of funds going directly to beneficiaries
+                and 15% for operational costs. Quarterly reports are shared with all donors.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <aside class="contact-side" aria-label="Contact information">
+          <article class="contact-info-card">
+            <h3>Contact Details</h3>
+            <div class="contact-info-line">
+              <strong>Email:</strong> info@seipproject.org
+            </div>
+            <div class="contact-info-line">
+              <strong>Phone:</strong> +91 97675 43210
+            </div>
+            <div class="contact-info-line">
+              <strong>Address:</strong> 123 Service Road, Capital Region
+            </div>
+          </article>
+
+          <article class="contact-info-card">
+            <h3>Office Hours</h3>
+            <div class="office-hours-row">
+              <span class="office-hours-day">Monday - Friday</span>
+              <strong>9:00 AM - 6:00 PM</strong>
+            </div>
+            <div class="office-hours-row">
+              <span class="office-hours-day">Saturday</span>
+              <strong>10:00 AM - 4:00 PM</strong>
+            </div>
+            <div class="office-hours-row">
+              <span class="office-hours-day">Sunday</span>
+              <strong>Closed</strong>
+            </div>
+            <p class="office-hours-note">
+              Note: For urgent matters, please call our emergency helpline at +91 98765 43210
+            </p>
+          </article>
+
+          <article class="contact-info-card">
+            <h3>Follow Us</h3>
+            <div class="contact-social-grid">
+              <a href="#" class="contact-social-btn">f&nbsp; Facebook</a>
+              <a href="#" class="contact-social-btn">x&nbsp; Twitter</a>
+              <a href="#" class="contact-social-btn">ig&nbsp; Instagram</a>
+              <a href="#" class="contact-social-btn">in&nbsp; LinkedIn</a>
+            </div>
+            <p class="contact-social-note">
+              Stay updated with our latest news, events, and impact stories.
+            </p>
+          </article>
+
+          <article class="contact-info-card contact-info-card--emergency">
+            <h3>Emergency Contact</h3>
+            <p>For urgent humanitarian assistance or crisis situations:</p>
+            <div class="contact-info-line">
+              <strong>+91 98765 43210</strong>
+            </div>
+            <small>Available 24/7</small>
+          </article>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo-row">
+              <img src="images/seip-logo.png" alt="SEIP Project logo" />
+            </div>
+            <p>
+              Empowering communities through education, healthcare, and
+              sustainable development. Creating positive change since 2016.
+            </p>
+            <ul class="footer-contact">
+              <li>123 Service Road, Capital Region</li>
+              <li>+252 61 456 7890</li>
+              <li>info@seipproject.org</li>
+            </ul>
+          </div>
+
+          <nav class="footer-links" aria-label="Quick Links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="work.html">Our Work</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+
+          <nav class="footer-links" aria-label="Get Involved">
+            <h3>Get Involved</h3>
+            <a href="donate.html">Donate Now</a>
+            <a href="get-involved.html">Volunteer</a>
+            <a href="#">Partnership</a>
+            <a href="#">Fundraise</a>
+          </nav>
+
+          <nav class="footer-links" aria-label="Resources">
+            <h3>Resources</h3>
+            <a href="#">Annual Reports</a>
+            <a href="index.html#stories">Impact Stories</a>
+            <a href="#">Media Kit</a>
+            <a href="#">Newsletter</a>
+          </nav>
+        </div>
+
+        <div class="footer-newsletter">
+          <div>
+            <h3>Stay Updated</h3>
+            <p>Subscribe to our newsletter for impact stories and updates.</p>
+          </div>
+          <form class="footer-newsletter__form">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">x</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+          </div>
+          <p>&copy; <span id="year"></span> SEIP Project NGO. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
